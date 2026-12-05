@@ -21,31 +21,9 @@ This project provides an automated "install.sh" installation script to help user
 - Sufficient free storage
 - Basic terminal knowledge
 
-🚀 Installation
+🚀 Installation for termux
 
-Step 1: Update Termux packages.
-
-pkg update && pkg upgrade -y
-
-Step 2: Install Git.
-
-pkg install git -y
-
-Step 3: Clone this repository.
-
-git clone YOUR_GITHUB_REPOSITORY_URL
-
-Step 4: Enter the project directory.
-
-cd YOUR_REPOSITORY_NAME
-
-Step 5: Give execution permission.
-
-chmod +x install.sh
-
-Step 6: Run the installer.
-
-./install.sh
+pkg update -y && pkg install git -y && git clone https://github.com/susher6622/Termux-Desktop.git && cd Termux-Desktop && bash install.sh
 
 ⚠️ Disclaimer
 
